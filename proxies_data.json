@@ -1,0 +1,84 @@
+{
+  "proxies": [
+    {
+      "ip": "198.23.239.134",
+      "port": "6540",
+      "username": "teszjltx",
+      "password": "dc4yhbcynnoc",
+      "usage_count": 0,
+      "max_usage": 5
+    },
+    {
+      "ip": "45.38.107.97",
+      "port": "6014",
+      "username": "teszjltx",
+      "password": "dc4yhbcynnoc",
+      "usage_count": 0,
+      "max_usage": 5
+    },
+    {
+      "ip": "107.172.163.27",
+      "port": "6543",
+      "username": "teszjltx",
+      "password": "dc4yhbcynnoc",
+      "usage_count": 0,
+      "max_usage": 5
+    },
+    {
+      "ip": "64.137.96.74",
+      "port": "6641",
+      "username": "teszjltx",
+      "password": "dc4yhbcynnoc",
+      "usage_count": 0,
+      "max_usage": 5
+    },
+    {
+      "ip": "45.43.186.39",
+      "port": "6257",
+      "username": "teszjltx",
+      "password": "dc4yhbcynnoc",
+      "usage_count": 0,
+      "max_usage": 5
+    },
+    {
+      "ip": "154.203.43.247",
+      "port": "5536",
+      "username": "teszjltx",
+      "password": "dc4yhbcynnoc",
+      "usage_count": 0,
+      "max_usage": 5
+    },
+    {
+      "ip": "84.247.60.125",
+      "port": "6095",
+      "username": "teszjltx",
+      "password": "dc4yhbcynnoc",
+      "usage_count": 0,
+      "max_usage": 5
+    },
+    {
+      "ip": "216.10.27.159",
+      "port": "6837",
+      "username": "teszjltx",
+      "password": "dc4yhbcynnoc",
+      "usage_count": 0,
+      "max_usage": 5
+    },
+    {
+      "ip": "136.0.207.84",
+      "port": "6661",
+      "username": "teszjltx",
+      "password": "dc4yhbcynnoc",
+      "usage_count": 0,
+      "max_usage": 5
+    },
+    {
+      "ip": "142.147.128.93",
+      "port": "6593",
+      "username": "teszjltx",
+      "password": "dc4yhbcynnoc",
+      "usage_count": 0,
+      "max_usage": 5
+    }
+  ]
+}
